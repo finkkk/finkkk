@@ -2,7 +2,7 @@
 
 ## Activity
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=finkkk&bg_color=0d1117&color=58a6ff&line=58a6ff&point=1f6feb&area=false&hide_border=true)
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=finkkk&bg_color=ffffff&color=24292f&line=0969da&point=1f6feb&area=false&hide_border=true)
 
 
 <!--
