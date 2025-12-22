@@ -1,4 +1,9 @@
-## Hi there 👋
+## Hi there I'm finkkk ! 👋
+
+## Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=finkkk&bg_color=0d1117&color=58a6ff&line=58a6ff&point=1f6feb&area=false&hide_border=true)
+
 
 <!--
 **finkkk/finkkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
