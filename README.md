@@ -1,21 +1,21 @@
-## Hi there I'm finkkk ! 👋
+## Hi there I'm finkkk ! 
+
+I'm a software developer with a focus on game development, tooling, and framework design.
+
+I mainly work with **Unity** and **C#**, and I'm interested in building scalable, maintainable systems and improving developer workflows.
 
 ## Activity
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=finkkk&bg_color=ffffff&color=24292f&line=0969da&point=1f6feb&area=false&hide_border=true)
 
+### About
 
-<!--
-**finkkk/finkkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Unity / C# developer  
+- Game framework and tooling enthusiast  
+- Open-source oriented  
 
-Here are some ideas to get you started:
+### Blog
+I write technical notes and development logs on my personal blog:  
+**https://finkkk.cn**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Thanks for visiting.
