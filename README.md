@@ -1,8 +1,8 @@
 ## Hi there I'm finkkk ! 
 
-I'm a software developer with a focus on game development, tooling, and framework design.
+I'm a software developer with a strong interest in **XR (VR/AR)** development and immersive interactive experiences.
 
-I mainly work with **Unity** and **C#**, and I'm interested in building scalable, maintainable systems and improving developer workflows.
+I mainly work with **Unity** and **C#**, focusing on building and developing **XR games and applications**, with an emphasis on performance, interaction design, and long-term maintainability.
 
 ## Activity
 
@@ -11,8 +11,10 @@ I mainly work with **Unity** and **C#**, and I'm interested in building scalable
 ### About
 
 - Unity / C# developer  
-- Game framework and tooling enthusiast  
-- Open-source oriented  
+- XR (VR/AR) enthusiast and developer  
+- Minecraft mod developer  
+- General software development across multiple domains  
+- Open-source oriented
 
 ### Blog
 I write technical notes and development logs on my personal blog:  
