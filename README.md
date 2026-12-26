@@ -12,6 +12,22 @@ I mainly work with **Unity** and **C#**, focusing on building and developing **X
 - General software development across multiple domains  
 - Open-source oriented
 
+## Activity
+
+![finkkk's GitHub contribution chart](https://ghchart.rshah.org/40c463/finkkk)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=finkkk&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=finkkk&theme=github" />
+  <img alt="finkkk's GitHub profile summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=finkkk&theme=github" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=finkkk&theme=github-dark-blue&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=finkkk&theme=default&hide_border=true" />
+  <img alt="finkkk's GitHub streak stats" src="https://streak-stats.demolab.com?user=finkkk&theme=default&hide_border=true" />
+</picture>
+
 ## Blog
 I write technical notes and development logs on my personal blog:  
 **https://finkkk.cn**
